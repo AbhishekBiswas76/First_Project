@@ -1,6 +1,8 @@
-Expenditure = {'Rent': 1000, 'Food': 500, 'Transport': 200}
-
-
-Sum=sum(Expenditure.values())
-
-print(Sum)
+while True:
+    try:
+        print("Enter a Valid Number!")
+        x = int(input())
+        print("A Valid Number Is Fetched!")
+        break
+    except ValueError:
+        print("No Valid Number! Try Again!")
